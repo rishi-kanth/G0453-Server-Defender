@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SERVER DEFENDER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-wrapper">
+
+        <header class="header">
+            <div class="logo">SERVER<span> DEFENDER</span></div>
+
+            <div class="hud">
+                <div>LEVEL <span id="level">1</span></div>
+                <div>SCORE <span id="score">0</span></div>
+                <div>ENERGY <span id="energy">10</span></div>
+                <div>TIME <span id="timer">00:00</span></div>
+            </div>
+        </header>
+
+        <div class="game-info">
+            <span id="mission">MISSION: PROTECT THE SERVER</span>
+            <span id="status">SYSTEM ONLINE</span>
+        </div>
+
+        <canvas id="game" width="960" height="600"></canvas>
+
+        <section class="bottom">
+
+            <div class="instructions">
+                CLICK A SERVER TO SELECT IT.
+                <br>
+                CLICK ALLOCATE SHIELD TO DEFEND IT.
+                <br>
+                Manage your limited security energy.
+            </div>
+
+            <div class="actions">
+                <button id="allocateBtn">ALLOCATE SHIELD</button>
+                <button id="restartBtn" class="secondary">RESTART</button>
+            </div>
+
+        </section>
+
+        <div id="overlay">
+            <div class="overlay-content">
+                <h1 id="overlayTitle">SERVER DEFENDER</h1>
+                <h2 id="overlaySubtitle">CYBER SECURITY PROTOCOL</h2>
+
+                <p id="overlayDescription">
+                    Your network is under attack.
+
+                    <br><br>
+
+                    Select a server and allocate your limited
+                    security resources.
+
+                    <br><br>
+
+                    Protect the network. Stop the intruders.
+                </p>
+
+                <button id="startBtn">START DEFENSE</button>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,186 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Inter:wght@400;600;800&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #050a16;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    overflow: hidden;
+}
+
+.game-wrapper {
+    width: min(1000px, 96vw);
+    position: relative;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #00e5ff;
+    text-shadow: 0 0 15px #00e5ff;
+}
+
+.logo span {
+    color: white;
+}
+
+.hud {
+    display: flex;
+    gap: 18px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.hud div {
+    color: #00e5ff;
+}
+
+.hud span {
+    color: white;
+    margin-left: 4px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 14px;
+    background: #101d32;
+    border: 1px solid #173f5b;
+    border-bottom: none;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10px;
+    color: #00e5ff;
+    letter-spacing: 1px;
+}
+
+#status {
+    color: #4dff9c;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    background: #081426;
+    border: 2px solid #00c8ff;
+    box-shadow: 0 0 25px #00c8ff33;
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.instructions {
+    color: #8fa7c7;
+    font-size: 11px;
+    line-height: 2;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 13px 18px;
+    border: 1px solid #00e5ff;
+    background: #00a8c7;
+    color: #04111d;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+button:hover {
+    background: #7af3ff;
+    box-shadow: 0 0 20px #00e5ff;
+}
+
+button.secondary {
+    color: white;
+    background: #17243a;
+    border-color: #455a78;
+}
+
+#overlay {
+    position: absolute;
+    inset: 40px 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #030916e8;
+    backdrop-filter: blur(8px);
+    z-index: 5;
+}
+
+#overlay.hidden {
+    display: none;
+}
+
+.overlay-content {
+    max-width: 480px;
+    padding: 25px;
+}
+
+.overlay-content h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(26px, 5vw, 44px);
+    color: #00e5ff;
+    text-shadow: 0 0 20px #00e5ff;
+}
+
+.overlay-content h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 14px;
+    color: #7d9cbf;
+}
+
+.overlay-content p {
+    font-size: 13px;
+    line-height: 2;
+    color: #b3c5df;
+}
+
+@media (max-width: 650px) {
+    .hud {
+        gap: 9px;
+        font-size: 10px;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .instructions {
+        font-size: 9px;
+    }
+}
