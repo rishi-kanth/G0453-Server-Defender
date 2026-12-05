@@ -229,3 +229,5 @@ button.secondary:hover { background: #243954; border-color: #7892b5; box-shadow:
 
 canvas { transition: box-shadow .25s ease, border-color .25s ease; }
 canvas:hover { border-color: #7af3ff; }
+
+.actions { align-items: center; }
