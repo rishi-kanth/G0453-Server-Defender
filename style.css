@@ -216,3 +216,5 @@ button:focus-visible { outline: 2px solid #ffffff; outline-offset: 3px; }
 button { transition: background-color .2s ease, box-shadow .2s ease, transform .2s ease; }
 
 button.secondary:hover { background: #243954; border-color: #7892b5; box-shadow: 0 0 14px #7892b544; }
+
+.overlay-content { border: 1px solid #00e5ff33; background: #081426aa; border-radius: 6px; box-shadow: 0 0 35px #00e5ff12; }
