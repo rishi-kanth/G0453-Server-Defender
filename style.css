@@ -190,3 +190,5 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 :root { --neon-cyan: #00e5ff; --panel-bg: #101d32; --muted-text: #8fa7c7; --panel-border: #173f5b; }
 
 .game-wrapper { padding: 8px 0; }
+
+.logo { line-height: 1.25; }
