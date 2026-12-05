@@ -212,3 +212,5 @@ button { border-radius: 3px; }
 button:active { transform: translateY(1px) scale(.99); }
 
 button:focus-visible { outline: 2px solid #ffffff; outline-offset: 3px; }
+
+button { transition: background-color .2s ease, box-shadow .2s ease, transform .2s ease; }
