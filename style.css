@@ -192,3 +192,5 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .game-wrapper { padding: 8px 0; }
 
 .logo { line-height: 1.25; }
+
+.hud span { font-variant-numeric: tabular-nums; }
