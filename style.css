@@ -222,3 +222,5 @@ button.secondary:hover { background: #243954; border-color: #7892b5; box-shadow:
 .overlay-content h1 { line-height: 1.15; letter-spacing: 1px; }
 
 .overlay-content p { max-width: 42ch; margin: 16px auto 20px; }
+
+.overlay-content h2 { letter-spacing: 2px; text-transform: uppercase; }
