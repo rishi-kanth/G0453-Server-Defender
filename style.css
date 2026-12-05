@@ -233,3 +233,5 @@ canvas:hover { border-color: #7af3ff; }
 .actions { align-items: center; }
 
 @media (max-width: 650px) { button { min-height: 44px; padding: 12px 15px; } }
+
+@media (max-width: 420px) { .game-info { gap: 8px; font-size: 8px; padding: 9px 10px; } .bottom { align-items: stretch; } .actions button { flex: 1 1 auto; } }
