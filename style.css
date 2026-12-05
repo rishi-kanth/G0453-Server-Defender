@@ -220,3 +220,5 @@ button.secondary:hover { background: #243954; border-color: #7892b5; box-shadow:
 .overlay-content { border: 1px solid #00e5ff33; background: #081426aa; border-radius: 6px; box-shadow: 0 0 35px #00e5ff12; }
 
 .overlay-content h1 { line-height: 1.15; letter-spacing: 1px; }
+
+.overlay-content p { max-width: 42ch; margin: 16px auto 20px; }
