@@ -231,3 +231,5 @@ canvas { transition: box-shadow .25s ease, border-color .25s ease; }
 canvas:hover { border-color: #7af3ff; }
 
 .actions { align-items: center; }
+
+@media (max-width: 650px) { button { min-height: 44px; padding: 12px 15px; } }
