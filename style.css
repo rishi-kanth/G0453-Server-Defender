@@ -210,3 +210,5 @@ canvas { box-shadow: 0 0 25px #00c8ff33, inset 0 0 24px #00c8ff0a; }
 button { border-radius: 3px; }
 
 button:active { transform: translateY(1px) scale(.99); }
+
+button:focus-visible { outline: 2px solid #ffffff; outline-offset: 3px; }
