@@ -226,3 +226,6 @@ button.secondary:hover { background: #243954; border-color: #7892b5; box-shadow:
 .overlay-content h2 { letter-spacing: 2px; text-transform: uppercase; }
 
 .overlay-content h2 { line-height: 1.6; }
+
+canvas { transition: box-shadow .25s ease, border-color .25s ease; }
+canvas:hover { border-color: #7af3ff; }
