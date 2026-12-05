@@ -218,3 +218,5 @@ button { transition: background-color .2s ease, box-shadow .2s ease, transform .
 button.secondary:hover { background: #243954; border-color: #7892b5; box-shadow: 0 0 14px #7892b544; }
 
 .overlay-content { border: 1px solid #00e5ff33; background: #081426aa; border-radius: 6px; box-shadow: 0 0 35px #00e5ff12; }
+
+.overlay-content h1 { line-height: 1.15; letter-spacing: 1px; }
